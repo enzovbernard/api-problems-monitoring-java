@@ -18,7 +18,7 @@ import static org.springframework.hateoas.server.mvc.WebMvcLinkBuilder.methodOn;
 
 @RestController
 @RequestMapping("/api/sensores")
-@Tag(name = "Sensor")
+@Tag(name = "4. Sensores", description = "Mapeamento e status dos sensores de telemetria")
 public class SensorController {
 
     @Autowired

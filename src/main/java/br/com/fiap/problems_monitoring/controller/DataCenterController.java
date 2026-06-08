@@ -18,7 +18,7 @@ import static org.springframework.hateoas.server.mvc.WebMvcLinkBuilder.methodOn;
 
 @RestController
 @RequestMapping("/api/datacenters")
-@Tag(name = "Data Center", description = "Endpoints para gerenciamento dos racks")
+@Tag(name = "3. Data Centers", description = "Cadastro dos ambientes físicos monitorados")
 public class DataCenterController {
 
     @Autowired

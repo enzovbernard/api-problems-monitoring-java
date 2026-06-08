@@ -24,7 +24,7 @@ import jakarta.validation.Valid;
 
 @RestController
 @RequestMapping("/api/manutencoes")
-@Tag(name = "Manutenção")
+@Tag(name = "7. Manutenções", description = "Ordens de serviço para correção de problemas")
 public class ManutencaoController {
 
     @Autowired

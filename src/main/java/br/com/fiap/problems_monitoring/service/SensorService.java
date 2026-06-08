@@ -35,7 +35,10 @@ public class SensorService {
         Sensor s = new Sensor();
         s.setTipo(dto.tipo());
         s.setUnidadeMedida(dto.unidadeMedida());
-        s.setDataCenter(dataCenterRepository.findById(dto.dataCenterId()).orElseThrow());
+        s.setAtividade("A"); 
+        
+        s.setDataCenter(dataCenterRepository.findById(dto.dataCenterId())
+                .orElseThrow(() -> new RuntimeException("DataCenter não encontrado com o ID fornecido")));
         
         return SensorResponseDTO.fromEntity(repository.save(s));
     }
@@ -44,7 +47,8 @@ public class SensorService {
         Sensor s = repository.findById(id).orElseThrow(() -> new RuntimeException("Sensor não encontrado"));
         s.setTipo(dto.tipo());
         s.setUnidadeMedida(dto.unidadeMedida());
-        s.setDataCenter(dataCenterRepository.findById(dto.dataCenterId()).orElseThrow());
+        s.setDataCenter(dataCenterRepository.findById(dto.dataCenterId())
+                .orElseThrow(() -> new RuntimeException("DataCenter não encontrado com o ID fornecido")));
         
         return SensorResponseDTO.fromEntity(repository.save(s));
     }

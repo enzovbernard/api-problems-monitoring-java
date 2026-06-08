@@ -26,7 +26,7 @@ import jakarta.validation.Valid;
 
 @RestController
 @RequestMapping("/api/tipos-alerta")
-@Tag(name = "Tipo de Alerta")
+@Tag(name = "5. Tipos de Alerta", description = "Cadastro de categorias e níveis de criticidade dos alertas")
 public class TipoAlertaController {
 
     @Autowired

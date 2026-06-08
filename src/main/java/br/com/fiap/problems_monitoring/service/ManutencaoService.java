@@ -39,8 +39,13 @@ public class ManutencaoService {
         Manutencao m = new Manutencao();
         m.setDataManutencao(dto.dataManutencao());
         m.setTipoManutencao(dto.tipoManutencao());
-        m.setFuncionario(funcionarioRepository.findById(dto.funcionarioId()).orElseThrow());
-        m.setAlerta(alertaRepository.findById(dto.alertaId()).orElseThrow());
+        m.setStatusManutencao(dto.statusManutencao());
+        
+        m.setFuncionario(funcionarioRepository.findById(dto.funcionarioId())
+                .orElseThrow(() -> new RuntimeException("Funcionário não encontrado")));
+        m.setAlerta(alertaRepository.findById(dto.alertaId())
+                .orElseThrow(() -> new RuntimeException("Alerta não encontrado")));
+        
         return ManutencaoResponseDTO.fromEntity(repository.save(m));
     }
 
@@ -48,8 +53,13 @@ public class ManutencaoService {
         Manutencao m = repository.findById(id).orElseThrow(() -> new RuntimeException("Manutenção não encontrada"));
         m.setDataManutencao(dto.dataManutencao());
         m.setTipoManutencao(dto.tipoManutencao());
-        m.setFuncionario(funcionarioRepository.findById(dto.funcionarioId()).orElseThrow());
-        m.setAlerta(alertaRepository.findById(dto.alertaId()).orElseThrow());
+        m.setStatusManutencao(dto.statusManutencao());
+        
+        m.setFuncionario(funcionarioRepository.findById(dto.funcionarioId())
+                .orElseThrow(() -> new RuntimeException("Funcionário não encontrado")));
+        m.setAlerta(alertaRepository.findById(dto.alertaId())
+                .orElseThrow(() -> new RuntimeException("Alerta não encontrado")));
+        
         return ManutencaoResponseDTO.fromEntity(repository.save(m));
     }
 

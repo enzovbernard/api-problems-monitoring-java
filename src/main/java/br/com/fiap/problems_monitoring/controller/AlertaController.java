@@ -18,7 +18,7 @@ import static org.springframework.hateoas.server.mvc.WebMvcLinkBuilder.methodOn;
 
 @RestController
 @RequestMapping("/api/alertas")
-@Tag(name = "Alerta")
+@Tag(name = "6. Alertas", description = "Histórico de incidentes e criticidade")
 public class AlertaController {
 
     @Autowired

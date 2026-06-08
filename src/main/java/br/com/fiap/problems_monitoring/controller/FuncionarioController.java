@@ -18,7 +18,7 @@ import static org.springframework.hateoas.server.mvc.WebMvcLinkBuilder.methodOn;
 
 @RestController
 @RequestMapping("/api/funcionarios")
-@Tag(name = "Funcionário")
+@Tag(name = "2. Funcionários", description = "Cadastro e gerenciamento de operadores")
 public class FuncionarioController {
 
     @Autowired

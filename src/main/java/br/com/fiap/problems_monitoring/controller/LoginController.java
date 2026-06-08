@@ -1,8 +1,5 @@
 package br.com.fiap.problems_monitoring.controller;
 
-import br.com.fiap.problems_monitoring.config.TokenService;
-import br.com.fiap.problems_monitoring.model.Funcionario;
-import jakarta.validation.Valid;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;
 import org.springframework.security.authentication.AuthenticationManager;
@@ -12,8 +9,14 @@ import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
+import br.com.fiap.problems_monitoring.config.TokenService;
+import br.com.fiap.problems_monitoring.model.Funcionario;
+import io.swagger.v3.oas.annotations.tags.Tag;
+import jakarta.validation.Valid;
+
 @RestController
 @RequestMapping("/api/login")
+@Tag(name = "1. Autenticação", description = "Endpoint para login e geração de tokens JWT")
 public class LoginController {
 
     @Autowired

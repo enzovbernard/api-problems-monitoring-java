@@ -12,5 +12,8 @@ public record SensorRequestDTO(
     String unidadeMedida,
 
     @NotNull(message = "O ID do DataCenter é obrigatório")
-    Long dataCenterId
+    Long dataCenterId,
+    
+    @NotBlank(message = "A atividade do sensor é obrigatória (Use 'A' ou 'I')")
+    String atividade
 ) {}
