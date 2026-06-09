@@ -1,6 +1,6 @@
-INSERT INTO T_PM_FUNCIONARIO (nm_funcionario, email_funcionario, tel_funcionario, cargo_funcionario, senha) VALUES ('Carlos Silva', 'carlos@dc.com', '11999990001', 'Tecnico', 'senha123');
-INSERT INTO T_PM_FUNCIONARIO (nm_funcionario, email_funcionario, tel_funcionario, cargo_funcionario, senha) VALUES ('Mariana Souza', 'mariana@dc.com', '11999990002', 'Analista', 'senha123');
-INSERT INTO T_PM_FUNCIONARIO (nm_funcionario, email_funcionario, tel_funcionario, cargo_funcionario, senha) VALUES ('Pedro Lima', 'pedro@dc.com', '11999990003', 'Supervisor', 'senha123');
+INSERT INTO T_PM_FUNCIONARIO (nm_funcionario, email_funcionario, tel_funcionario, cargo_funcionario, senha) VALUES ('Carlos Silva', 'carlos@dc.com', '11999990001', 'Tecnico', '$2a$12$Cf7THKVNZLkfvOZTtzNBduxAiYN4UnYLOymVKf8Vug1Ny9tupahhW');
+INSERT INTO T_PM_FUNCIONARIO (nm_funcionario, email_funcionario, tel_funcionario, cargo_funcionario, senha) VALUES ('Mariana Souza', 'mariana@dc.com', '11999990002', 'Analista', '$2a$12$Cf7THKVNZLkfvOZTtzNBduxAiYN4UnYLOymVKf8Vug1Ny9tupahhW');
+INSERT INTO T_PM_FUNCIONARIO (nm_funcionario, email_funcionario, tel_funcionario, cargo_funcionario, senha) VALUES ('Pedro Lima', 'pedro@dc.com', '11999990003', 'Supervisor', '$2a$12$Cf7THKVNZLkfvOZTtzNBduxAiYN4UnYLOymVKf8Vug1Ny9tupahhW');
 
 INSERT INTO T_PM_TIPO_ALERTA (tipo, nivel_alerta, descricao) VALUES ('Superaquecimento', 'ALTO', 'Temperatura acima do limite permitido');
 INSERT INTO T_PM_TIPO_ALERTA (tipo, nivel_alerta, descricao) VALUES ('Umidade Alta', 'MEDIO', 'Umidade acima do ideal');
