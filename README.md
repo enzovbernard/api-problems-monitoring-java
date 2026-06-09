@@ -201,7 +201,7 @@ POST /api/login
 
 | Recurso | Link |
 |----------|----------|
-| Deploy | https://api-problems-monitoring-java.onrender.com |
+| Link de Deploy | https://api-problems-monitoring-java.onrender.com/swagger-ui/index.html |
 | Vídeo de apresentação |  |
 | Documentação da API (Swagger UI) | http://localhost:8080/swagger-ui/index.html |
 
